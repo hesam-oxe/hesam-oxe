@@ -470,11 +470,11 @@ and `while false { … }` from the emitted bytecode entirely. The disassembler i
 
 ### ⚡ RECENT ACTIVITY
 <!-- ACTIVITY-START -->
-- ⚔️ `PullRequestEvent` @ [openssl/openssl](https://github.com/openssl/openssl) — 2026-11-19
-- 🔥 `PushEvent` @ [hesam-oxe/seatunnel](https://github.com/hesam-oxe/seatunnel) — 2026-11-17
-- ⚔️ `PullRequestEvent` @ [openssl/openssl](https://github.com/openssl/openssl) — 2026-11-16
-- 🔥 `PushEvent` @ [hesam-oxe/Phobos](https://github.com/hesam-oxe/Phobos) — 2026-11-13
-- 🔥 `PushEvent` @ [hesam-oxe/Phobos](https://github.com/hesam-oxe/Phobos) — 2026-11-13
+- ⚔️ `PullRequestEvent` @ [parchlinux/pacman-utils](https://github.com/parchlinux/pacman-utils) — 2026-11-29
+- ⚔️ `PullRequestEvent` @ [parchlinux/parch-tweaks](https://github.com/parchlinux/parch-tweaks) — 2026-11-29
+- ⚔️ `PullRequestEvent` @ [parchlinux/mirrorman](https://github.com/parchlinux/mirrorman) — 2026-11-29
+- ⚔️ `PullRequestEvent` @ [parchlinux/PKM](https://github.com/parchlinux/PKM) — 2026-11-29
+- ⚔️ `PullRequestEvent` @ [parchlinux/pastor](https://github.com/parchlinux/pastor) — 2026-11-29
 <!-- ACTIVITY-END -->
 
 <div align="center">
