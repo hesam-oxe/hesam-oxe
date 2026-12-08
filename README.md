@@ -470,11 +470,11 @@ and `while false { … }` from the emitted bytecode entirely. The disassembler i
 
 ### ⚡ RECENT ACTIVITY
 <!-- ACTIVITY-START -->
-- ⚔️ `PullRequestEvent` @ [parchlinux/parch-mcp](https://github.com/parchlinux/parch-mcp) — 2026-12-07
-- ⚔️ `PullRequestEvent` @ [parchlinux/parch-mcp](https://github.com/parchlinux/parch-mcp) — 2026-12-07
-- 🔥 `PushEvent` @ [devunionhq/.github](https://github.com/devunionhq/.github) — 2026-12-05
-- ⚔️ `PullRequestEvent` @ [Rayiumir/gologah](https://github.com/Rayiumir/gologah) — 2026-12-05
-- ⚔️ `PullRequestEvent` @ [parchlinux/pacman-utils](https://github.com/parchlinux/pacman-utils) — 2026-11-29
+- 🔥 `PushEvent` @ [hesam-oxe/parch-mcp](https://github.com/hesam-oxe/parch-mcp) — 2026-12-07
+- 🔥 `PushEvent` @ [hesam-oxe/parch-mcp](https://github.com/hesam-oxe/parch-mcp) — 2026-12-07
+- ⚔️ `PullRequestEvent` @ [parchlinux/pastor](https://github.com/parchlinux/pastor) — 2026-12-08
+- 🔥 `PushEvent` @ [hesam-oxe/parch-mcp](https://github.com/hesam-oxe/parch-mcp) — 2026-12-07
+- 🔥 `PushEvent` @ [hesam-oxe/parch-mcp](https://github.com/hesam-oxe/parch-mcp) — 2026-12-07
 <!-- ACTIVITY-END -->
 
 <div align="center">
