@@ -470,11 +470,11 @@ and `while false { … }` from the emitted bytecode entirely. The disassembler i
 
 ### ⚡ RECENT ACTIVITY
 <!-- ACTIVITY-START -->
+- ⚔️ `PullRequestEvent` @ [Rayiumir/gologah](https://github.com/Rayiumir/gologah) — 2026-12-10
+- ⚔️ `PullRequestEvent` @ [Rayiumir/gologah](https://github.com/Rayiumir/gologah) — 2026-12-10
 - 🔥 `PushEvent` @ [hesam-oxe/rtk](https://github.com/hesam-oxe/rtk) — 2026-12-08
 - ⚔️ `PullRequestEvent` @ [parchlinux/pkgbuilds](https://github.com/parchlinux/pkgbuilds) — 2026-12-09
 - 🔥 `PushEvent` @ [hesam-oxe/parch-mcp](https://github.com/hesam-oxe/parch-mcp) — 2026-12-07
-- 🔥 `PushEvent` @ [hesam-oxe/parch-mcp](https://github.com/hesam-oxe/parch-mcp) — 2026-12-07
-- ⚔️ `PullRequestEvent` @ [parchlinux/pastor](https://github.com/parchlinux/pastor) — 2026-12-08
 <!-- ACTIVITY-END -->
 
 <div align="center">
