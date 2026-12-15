@@ -26,6 +26,12 @@
 
 <img src="assets/marquee-alert.svg" width="100%" alt="verified facts ticker"/>
 
+<div align="center">
+<a href="https://hesam-oxe.github.io/cinematic/"><img src="assets/vault-button.svg" width="100%" alt="Enter the Vault — cinematic experience: flashing images, loud sound, 60 seconds"/></a>
+</div>
+
+> ⚠️ **Warning before you press it:** the vault is a 60-second cinematic breach — flashing images, synthesized horror sound, fullscreen. Headphones on. Skip anytime.
+
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/glitch-name-light.svg"/>
   <img src="assets/hero-forge.svg" width="100%" alt="Hesam Jamali — compilers, kernels, cryptography, security"/>
