@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="1200" height="150" font-family="'Cascadia Code','Fira Code','JetBrains Mono',monospace">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#12030a"/>
+      <stop offset="0.5" stop-color="#1f0410"/>
+      <stop offset="1" stop-color="#12030a"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#DC143C" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#DC143C" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#DC143C" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-60%" width="140%" height="220%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+  </defs>
+
+  <!-- glow pulse -->
+  <rect x="10" y="10" width="1180" height="130" rx="14" fill="none" stroke="#DC143C" stroke-width="3" opacity="0.55" filter="url(#soft)">
+    <animate attributeName="opacity" values="0.25;0.75;0.25" dur="2.2s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- body -->
+  <rect x="10" y="10" width="1180" height="130" rx="14" fill="url(#bg)" stroke="#DC143C" stroke-width="2.5"/>
+
+  <!-- moving sheen -->
+  <rect x="-300" y="10" width="420" height="130" fill="url(#sheen)" transform="skewX(-18)">
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="1900 0" dur="3.4s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- scanlines -->
+  <g stroke="#000" stroke-opacity="0.28" stroke-width="2">
+    <line x1="12" y1="34" x2="1188" y2="34"/><line x1="12" y1="52" x2="1188" y2="52"/>
+    <line x1="12" y1="70" x2="1188" y2="70"/><line x1="12" y1="88" x2="1188" y2="88"/>
+    <line x1="12" y1="106" x2="1188" y2="106"/><line x1="12" y1="124" x2="1188" y2="124"/>
+  </g>
+
+  <!-- play glyph, pulsing -->
+  <g transform="translate(86,75)">
+    <circle r="34" fill="none" stroke="#DC143C" stroke-width="2.5" opacity="0.8">
+      <animate attributeName="r" values="30;40;30" dur="1.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0.2;0.9" dur="1.6s" repeatCount="indefinite"/>
+    </circle>
+    <path d="M-9,-15 L17,0 L-9,15 Z" fill="#DC143C"/>
+  </g>
+
+  <!-- title -->
+  <text x="152" y="72" font-size="42" font-weight="bold" letter-spacing="6" fill="#FFFFFF">ENTER THE VAULT</text>
+  <text x="154" y="104" font-size="19" letter-spacing="4" fill="#8FA3BF">CINEMATIC BREACH · 60 SECONDS · FULLSCREEN</text>
+
+  <!-- warning chip -->
+  <g transform="translate(848,42)">
+    <rect width="306" height="66" rx="8" fill="#FFB000" fill-opacity="0.08" stroke="#FFB000" stroke-width="1.5"/>
+    <text x="153" y="30" text-anchor="middle" font-size="17" font-weight="bold" fill="#FFB000">⚠ FLASHING + LOUD</text>
+    <text x="153" y="52" text-anchor="middle" font-size="14" fill="#FFD27A">headphones on · skip anytime</text>
+  </g>
+
+  <!-- corner screws -->
+  <g fill="#5A6B84">
+    <circle cx="28" cy="28" r="4"/><circle cx="1172" cy="28" r="4"/>
+    <circle cx="28" cy="122" r="4"/><circle cx="1172" cy="122" r="4"/>
+  </g>
+</svg>
