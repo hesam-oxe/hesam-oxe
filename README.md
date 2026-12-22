@@ -476,11 +476,11 @@ and `while false { … }` from the emitted bytecode entirely. The disassembler i
 
 ### ⚡ RECENT ACTIVITY
 <!-- ACTIVITY-START -->
+- ⚔️ `PullRequestEvent` @ [Yog-Sotho/LLM-fine-tuner](https://github.com/Yog-Sotho/LLM-fine-tuner) — 2026-12-22
+- ⚔️ `PullRequestEvent` @ [Yog-Sotho/LLM-Sanitizer-Pro](https://github.com/Yog-Sotho/LLM-Sanitizer-Pro) — 2026-12-22
+- ⚔️ `PullRequestEvent` @ [Yog-Sotho/Brainbrew](https://github.com/Yog-Sotho/Brainbrew) — 2026-12-22
 - 🔥 `PushEvent` @ [hesam-oxe/openmct](https://github.com/hesam-oxe/openmct) — 2026-12-16
 - 🔥 `PushEvent` @ [hesam-oxe/hesam-oxe.github.io](https://github.com/hesam-oxe/hesam-oxe.github.io) — 2026-12-15
-- 🔥 `PushEvent` @ [hesam-oxe/hesam-oxe](https://github.com/hesam-oxe/hesam-oxe) — 2026-12-15
-- 🔥 `PushEvent` @ [hesam-oxe/openmct](https://github.com/hesam-oxe/openmct) — 2026-12-16
-- 🔥 `PushEvent` @ [hesam-oxe/openmct](https://github.com/hesam-oxe/openmct) — 2026-12-16
 <!-- ACTIVITY-END -->
 
 <div align="center">
