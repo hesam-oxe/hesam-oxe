@@ -476,11 +476,11 @@ and `while false { … }` from the emitted bytecode entirely. The disassembler i
 
 ### ⚡ RECENT ACTIVITY
 <!-- ACTIVITY-START -->
-- ⚔️ `PullRequestEvent` @ [Yog-Sotho/LLM-fine-tuner](https://github.com/Yog-Sotho/LLM-fine-tuner) — 2026-12-22
-- ⚔️ `PullRequestEvent` @ [Yog-Sotho/LLM-Sanitizer-Pro](https://github.com/Yog-Sotho/LLM-Sanitizer-Pro) — 2026-12-22
-- ⚔️ `PullRequestEvent` @ [Yog-Sotho/Brainbrew](https://github.com/Yog-Sotho/Brainbrew) — 2026-12-22
-- 🔥 `PushEvent` @ [hesam-oxe/openmct](https://github.com/hesam-oxe/openmct) — 2026-12-16
-- 🔥 `PushEvent` @ [hesam-oxe/hesam-oxe.github.io](https://github.com/hesam-oxe/hesam-oxe.github.io) — 2026-12-15
+- 🔥 `PushEvent` @ [hesam-oxe/hive-app](https://github.com/hesam-oxe/hive-app) — 2026-12-25
+- 🔥 `PushEvent` @ [hesam-oxe/base-config](https://github.com/hesam-oxe/base-config) — 2026-12-25
+- 🔥 `PushEvent` @ [hesam-oxe/tritonparse](https://github.com/hesam-oxe/tritonparse) — 2026-12-25
+- 🔥 `PushEvent` @ [hesam-oxe/hive-app](https://github.com/hesam-oxe/hive-app) — 2026-12-25
+- ⚔️ `PullRequestEvent` @ [parchlinux/parch-iso-plasma](https://github.com/parchlinux/parch-iso-plasma) — 2026-12-25
 <!-- ACTIVITY-END -->
 
 <div align="center">
