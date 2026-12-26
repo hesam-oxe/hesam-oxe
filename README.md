@@ -476,9 +476,9 @@ and `while false { … }` from the emitted bytecode entirely. The disassembler i
 
 ### ⚡ RECENT ACTIVITY
 <!-- ACTIVITY-START -->
-- ⚔️ `PullRequestEvent` @ [parchlinux/mirrorman](https://github.com/parchlinux/mirrorman) — 2026-12-26
-- 🔥 `PushEvent` @ [hesam-oxe/tritonparse](https://github.com/hesam-oxe/tritonparse) — 2026-12-25
 - 🔥 `PushEvent` @ [hesam-oxe/hive-app](https://github.com/hesam-oxe/hive-app) — 2026-12-25
+- 🔥 `PushEvent` @ [hesam-oxe/tritonparse](https://github.com/hesam-oxe/tritonparse) — 2026-12-25
+- ⚔️ `PullRequestEvent` @ [parchlinux/mirrorman](https://github.com/parchlinux/mirrorman) — 2026-12-26
 - 🔥 `PushEvent` @ [hesam-oxe/tritonparse](https://github.com/hesam-oxe/tritonparse) — 2026-12-25
 - 🔥 `PushEvent` @ [hesam-oxe/hive-app](https://github.com/hesam-oxe/hive-app) — 2026-12-25
 <!-- ACTIVITY-END -->
