@@ -476,11 +476,11 @@ and `while false { … }` from the emitted bytecode entirely. The disassembler i
 
 ### ⚡ RECENT ACTIVITY
 <!-- ACTIVITY-START -->
+- ⚔️ `PullRequestEvent` @ [unredacted/freesocks-control-plane](https://github.com/unredacted/freesocks-control-plane) — 2026-12-29
+- ⚔️ `PullRequestEvent` @ [Rayiumir/cutlet](https://github.com/Rayiumir/cutlet) — 2026-12-29
 - ⚔️ `PullRequestEvent` @ [Rayiumir/cutlet](https://github.com/Rayiumir/cutlet) — 2026-12-29
 - 🔥 `PushEvent` @ [hesam-oxe/tritonparse](https://github.com/hesam-oxe/tritonparse) — 2026-12-25
 - 🔥 `PushEvent` @ [hesam-oxe/hive-app](https://github.com/hesam-oxe/hive-app) — 2026-12-25
-- 🔥 `PushEvent` @ [hesam-oxe/hive-app](https://github.com/hesam-oxe/hive-app) — 2026-12-25
-- 🔥 `PushEvent` @ [hesam-oxe/tritonparse](https://github.com/hesam-oxe/tritonparse) — 2026-12-25
 <!-- ACTIVITY-END -->
 
 <div align="center">
